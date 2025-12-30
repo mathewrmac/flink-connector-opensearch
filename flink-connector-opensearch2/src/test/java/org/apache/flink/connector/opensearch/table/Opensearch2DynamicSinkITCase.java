@@ -45,7 +45,7 @@ import org.opensearch.action.get.GetRequest;
 import org.opensearch.action.search.SearchRequest;
 import org.opensearch.client.RequestOptions;
 import org.opensearch.client.RestHighLevelClient;
-import org.opensearch.core.rest.RestStatus;
+import org.opensearch.rest.RestStatus;
 import org.opensearch.search.SearchHits;
 import org.opensearch.testcontainers.OpensearchContainer;
 import org.slf4j.Logger;
